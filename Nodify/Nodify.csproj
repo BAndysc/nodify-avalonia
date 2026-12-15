@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFrameworks>netstandard2.0</TargetFrameworks>
+    <TargetFrameworks>net10.0</TargetFrameworks>
     <Nullable>enable</Nullable>
     <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
     <Authors>miroiu, bandysc</Authors>
@@ -37,9 +37,6 @@
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
     <WarningsAsErrors>AVP1000, AVP1001, AVP1002, AVP1010, AVP1011, AVP1012, AVP1013, AVP1020, AVP1021, AVP1022, AVP1030, AVP1031, AVP1032, AVP1040, AVA2001</WarningsAsErrors>
-    <RestoreAdditionalProjectSources>
-      https://nuget-feed-all.avaloniaui.net/v3/index.json
-    </RestoreAdditionalProjectSources>
   </PropertyGroup>
   <PropertyGroup>
     <LangVersion>12.0</LangVersion>
@@ -60,7 +57,7 @@
     </None>
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Avalonia" Version="11.2.999-cibuild0048166-alpha" />
+    <PackageReference Include="Avalonia" Version="12.0.5" />
   </ItemGroup>
   <ItemGroup>
     <None Remove="Themes\*.xaml" />
